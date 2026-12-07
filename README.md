@@ -119,10 +119,6 @@ return 0;
 
 
 
-##RESULT:
-
-The programs are executed successfully.
-
 
 
 
